@@ -12,10 +12,16 @@
 }*/
 
 :root {
+  /*--every: #180049;*/
   --dark-blue: #091540;
   --blue: #1b2cc1;
   --light-blue: #7692ff;
   --baby-blue: #abd2fa;
+
+  /*--dark-blue: hsl(from var(--every) h s 15%);
+  --blue: hsl(from var(--every) h s 40%);
+  --light-blue: hsl(from var(--every) h s 80%);
+  --baby-blue: hsl(from var(--every) h s 90%);*/
 
   --white: #fff;
   --black: #000;

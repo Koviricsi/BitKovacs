@@ -25,7 +25,7 @@
   font-family: "Chakra Petch", sans-serif;
   font-weight: bold;
   font-size: 26px;
-  color: var(--dark-blue);
+  color: hsl(from var(--dark-blue) h s 10%);
   width: 800px;
 }
 .landingText p span {

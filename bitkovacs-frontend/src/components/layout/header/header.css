@@ -3,7 +3,7 @@
 .header {
   width: 100%;
   min-height: 300px;
-  background: radial-gradient(var(--dark-blue) 50%, var(--blue));
+  background: radial-gradient(var(--dark-blue) 50%, hsl(from var(--blue) h s 25%));
   display: flex;
   justify-content: center;
   align-items: center;
