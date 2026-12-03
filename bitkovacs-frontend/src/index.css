@@ -1,6 +1,7 @@
 /*https://colorhunt.co/palette/0107360d1c4222396ffcf1d0*/
+/*https://colorhunt.co/palette/0915401b2cc17692ffabd2fa*/
 
-:root{
+/*:root{
   --dark-blue: #010736;
   --grey-blue: #0D1C42;
   --light-blue: #22396F;
@@ -8,6 +9,24 @@
 
   --white: #e8e8e8;
   --black: #111111;
+}*/
+
+:root {
+  /*--every: #180049;*/
+  --dark-blue: #091540;
+  --blue: #1b2cc1;
+  --light-blue: #7692ff;
+  --baby-blue: #abd2fa;
+
+  /*--dark-blue: hsl(from var(--every) h s 15%);
+  --blue: hsl(from var(--every) h s 40%);
+  --light-blue: hsl(from var(--every) h s 80%);
+  --baby-blue: hsl(from var(--every) h s 90%);*/
+
+  --white: #fff;
+  --black: #000;
+
+  --cover-size: 50%;
 }
 
 *,
@@ -16,18 +35,38 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  transition: all 0.1s;
+  scroll-behavior: smooth;
+  transition-behavior: allow-discrete;
 }
 
 body {
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
   line-height: 1.5;
-  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+#root {
+  min-height: 100dvh;
+  overflow-x: clip;
+  display: flex;
+  flex-direction: column;
 }
 
 img,
 svg {
   display: block;
   max-width: 100%;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.material-symbols-outlined {
+  -webkit-user-drag: none;
+  user-select: none;
 }
 
 a {
@@ -49,4 +88,38 @@ textarea {
 
 button {
   cursor: pointer;
+}
+
+.fade-left {
+  animation: slideFromLeft linear both;
+  animation-timeline: view();
+  animation-range: entry 0% cover var(--cover-size);
+}
+
+.fade-right {
+  animation: slideFromRight linear both;
+  animation-timeline: view();
+  animation-range: entry 0% cover var(--cover-size);
+}
+
+@keyframes slideFromLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-20%) translateY(-10%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) translateY(0);
+  }
+}
+
+@keyframes slideFromRight {
+  0% {
+    opacity: 0;
+    transform: translateX(20%) translateY(-10%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) translateY(0);
+  }
 }

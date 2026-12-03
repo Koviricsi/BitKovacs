@@ -1,0 +1,10 @@
+main {
+  width: 100%;
+  background: radial-gradient(
+    ellipse at bottom right,
+    var(--light-blue),
+    var(--baby-blue),
+    var(--white)
+  );
+  flex-grow: 1;
+}
