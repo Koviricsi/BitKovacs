@@ -4,28 +4,30 @@ nav {
   top: 0;
   z-index: 1000;
   width: 100%;
-  min-height: 130px;
-  height: 130px;
+  height: 68px;
+  padding-inline: 250px;
+  box-sizing: border-box;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  overflow: hidden;
   background-color: var(--dark-blue);
 }
+
+nav h3 {
+  margin: 0;
+  line-height: 1.1;
+}
+
 .nav-links-container,
 .nav-buttons-container {
   display: flex;
-  justify-content: space-around;
   align-items: center;
   height: 100%;
+  gap: 16px;
 }
-.nav-buttons-container {
-  padding-right: 20px;
-  gap: 20px;
-}
+
 .nav-links,
 .nav-buttons {
-  padding-inline: 30px;
   display: flex;
   align-items: center;
   cursor: pointer;
@@ -54,28 +56,71 @@ nav {
   }
 }
 .nav-links h3 {
-  font-size: 25px;
+  font-size: 15px;
 }
 .nav-links span {
-  font-size: 35px;
+  font-size: 16px;
   order: 0;
-  border: solid white 3px;
+  border: 2px solid var(--white);
   border-radius: 50%;
   padding: 4px;
   font-variation-settings: "FILL" 0;
   transition: all 0.2s;
 }
+
+/* SEARCH BAR */
+/*
+.search-bar-container {
+  display: flex;
+  align-items: center;
+  background-color: #162133;
+  border: 1px solid #2b3c56;
+  border-radius: 10px;
+  padding: 8px 14px;
+  width: 300px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  margin-right: 45px;
+  margin-left: auto;
+}
+
+.search-bar-container:focus-within {
+  border-color: #4f709c;
+  box-shadow: 0 0 3px #4f709c;
+}
+
+.search-icon {
+  color: #6b7d99;
+  margin-right: 10px;
+}
+
+.search-bar-container input {
+  background: none;
+  border: none;
+  outline: none;
+  color: var(--white);
+  font-size: 13px;
+  width: 100%;
+}
+
+.search-bar-container input::placeholder {
+  color: #6b7d99;
+}
+*/
+/* NAV BUTTONS */
+
 .nav-buttons {
   color: var(--white);
   justify-content: space-around;
-  gap: 10px;
+  gap: 8px;
   background-color: var(--dark-blue);
-  border: solid var(--white) 4px;
-  border-radius: 20px;
-  padding-block: 8px;
-  margin: 10px;
+  border: solid var(--white) 1px;
+  border-radius: 14px;
+  padding: 8px 18px;
+  height: 40px;
+  width: 100px;
   position: relative;
   transition: all 0.2s;
+
   &:is(:hover, :active, :focus) {
     color: var(--dark-blue);
     background-color: var(--white);
@@ -85,10 +130,10 @@ nav {
   }
 }
 .nav-buttons h3 {
-  font-size: 25px;
+  font-size: 15px;
 }
 .nav-buttons span {
-  font-size: 30px;
+  font-size: 18px;
   font-variation-settings: "FILL" 0;
   transition: all 0.2s;
 }

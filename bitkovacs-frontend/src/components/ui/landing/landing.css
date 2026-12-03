@@ -13,7 +13,7 @@
 }
 .landingText h1 {
   font-family: "Bangers", system-ui;
-  font-size: 80px;
+  font-size: 50px;
   color: var(--dark-blue);
 }
 .landingText h1 span {
@@ -24,7 +24,7 @@
 .landingText p {
   font-family: "Chakra Petch", sans-serif;
   font-weight: bold;
-  font-size: 26px;
+  font-size: 21px;
   color: hsl(from var(--dark-blue) h s 10%);
   width: 800px;
 }

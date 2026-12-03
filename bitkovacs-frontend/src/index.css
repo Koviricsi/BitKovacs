@@ -1,27 +1,8 @@
-/*https://colorhunt.co/palette/0107360d1c4222396ffcf1d0*/
-/*https://colorhunt.co/palette/0915401b2cc17692ffabd2fa*/
-
-/*:root{
-  --dark-blue: #010736;
-  --grey-blue: #0D1C42;
-  --light-blue: #22396F;
-  --cream: #FCF1D0;
-
-  --white: #e8e8e8;
-  --black: #111111;
-}*/
-
 :root {
-  /*--every: #180049;*/
   --dark-blue: #091540;
   --blue: #1b2cc1;
   --light-blue: #7692ff;
   --baby-blue: #abd2fa;
-
-  /*--dark-blue: hsl(from var(--every) h s 15%);
-  --blue: hsl(from var(--every) h s 40%);
-  --light-blue: hsl(from var(--every) h s 80%);
-  --baby-blue: hsl(from var(--every) h s 90%);*/
 
   --white: #fff;
   --black: #000;

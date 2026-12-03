@@ -1,5 +1,6 @@
 main {
   width: 100%;
+  padding-inline: 20px;
   background: radial-gradient(
     ellipse at bottom right,
     var(--light-blue),
