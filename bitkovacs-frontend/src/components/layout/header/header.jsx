@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./header.css";
 
-const images = import.meta.glob("../../../assets/images/header/*.png", {
+const images = import.meta.glob("../../../../public/assets/images/header/*.png", {
   eager: true,
 });
 
