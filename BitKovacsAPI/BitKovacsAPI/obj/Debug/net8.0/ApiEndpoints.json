@@ -1,0 +1,1262 @@
+[
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.AlkatreszController",
+    "Method": "Get",
+    "RelativePath": "api/Alkatresz",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[BitKovacsAPI.Models.Alkatresz, BitKovacsAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.AlkatreszController",
+    "Method": "Post",
+    "RelativePath": "api/Alkatresz",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.AlkatreszController\u002BAlkatreszDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.AlkatreszController",
+    "Method": "Get",
+    "RelativePath": "api/Alkatresz/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Alkatresz",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.AlkatreszController",
+    "Method": "Put",
+    "RelativePath": "api/Alkatresz/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.AlkatreszController\u002BAlkatreszDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.AlkatreszController",
+    "Method": "Patch",
+    "RelativePath": "api/Alkatresz/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.AlkatreszController\u002BAlkatreszPatchDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.AlkatreszController",
+    "Method": "Delete",
+    "RelativePath": "api/Alkatresz/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.CimController",
+    "Method": "Get",
+    "RelativePath": "api/Cim",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[BitKovacsAPI.Models.Cim, BitKovacsAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.CimController",
+    "Method": "Post",
+    "RelativePath": "api/Cim",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.CimController\u002BCimDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.CimController",
+    "Method": "Get",
+    "RelativePath": "api/Cim/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Cim",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.CimController",
+    "Method": "Put",
+    "RelativePath": "api/Cim/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.CimController\u002BCimDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.CimController",
+    "Method": "Patch",
+    "RelativePath": "api/Cim/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.CimController\u002BCimPatchDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.CimController",
+    "Method": "Delete",
+    "RelativePath": "api/Cim/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController",
+    "Method": "Get",
+    "RelativePath": "api/FelhAlkVelemenyez",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[BitKovacsAPI.Models.FelhAlkVelemenyez, BitKovacsAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController",
+    "Method": "Post",
+    "RelativePath": "api/FelhAlkVelemenyez",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController\u002BVelemenyDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController",
+    "Method": "Get",
+    "RelativePath": "api/FelhAlkVelemenyez/{felhId}/{alkId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "felhId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "alkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.FelhAlkVelemenyez",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController",
+    "Method": "Put",
+    "RelativePath": "api/FelhAlkVelemenyez/{felhId}/{alkId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "felhId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "alkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController\u002BVelemenyDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController",
+    "Method": "Patch",
+    "RelativePath": "api/FelhAlkVelemenyez/{felhId}/{alkId}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "felhId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "alkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController\u002BVelemenyPatchDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController",
+    "Method": "Delete",
+    "RelativePath": "api/FelhAlkVelemenyez/{felhId}/{alkId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "felhId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "alkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.FelhasznaloController",
+    "Method": "Get",
+    "RelativePath": "api/Felhasznalo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[BitKovacsAPI.Models.Felhasznalo, BitKovacsAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.FelhasznaloController",
+    "Method": "Post",
+    "RelativePath": "api/Felhasznalo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.FelhasznaloController\u002BFelhasznaloDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.FelhasznaloController",
+    "Method": "Get",
+    "RelativePath": "api/Felhasznalo/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Felhasznalo",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.FelhasznaloController",
+    "Method": "Put",
+    "RelativePath": "api/Felhasznalo/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.FelhasznaloController\u002BFelhasznaloDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.FelhasznaloController",
+    "Method": "Patch",
+    "RelativePath": "api/Felhasznalo/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.FelhasznaloController\u002BFelhasznaloPatchDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.FelhasznaloController",
+    "Method": "Delete",
+    "RelativePath": "api/Felhasznalo/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KategoriaController",
+    "Method": "Get",
+    "RelativePath": "api/Kategoria",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[BitKovacsAPI.Models.Kategoria, BitKovacsAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KategoriaController",
+    "Method": "Post",
+    "RelativePath": "api/Kategoria",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.KategoriaController\u002BKategoriaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KategoriaController",
+    "Method": "Get",
+    "RelativePath": "api/Kategoria/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Kategoria",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KategoriaController",
+    "Method": "Put",
+    "RelativePath": "api/Kategoria/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.KategoriaController\u002BKategoriaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KategoriaController",
+    "Method": "Patch",
+    "RelativePath": "api/Kategoria/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.KategoriaController\u002BKategoriaPatchDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KategoriaController",
+    "Method": "Delete",
+    "RelativePath": "api/Kategoria/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KonfAlkTartalmazController",
+    "Method": "Get",
+    "RelativePath": "api/KonfAlkTartalmaz",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[BitKovacsAPI.Models.KonfAlkTartalmaz, BitKovacsAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KonfAlkTartalmazController",
+    "Method": "Post",
+    "RelativePath": "api/KonfAlkTartalmaz",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.KonfAlkTartalmazController\u002BKonfAlkTartalmazDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KonfAlkTartalmazController",
+    "Method": "Get",
+    "RelativePath": "api/KonfAlkTartalmaz/{konfId}/{alkId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "konfId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "alkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.KonfAlkTartalmaz",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KonfAlkTartalmazController",
+    "Method": "Put",
+    "RelativePath": "api/KonfAlkTartalmaz/{konfId}/{alkId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "konfId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "alkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.KonfAlkTartalmazController\u002BKonfAlkTartalmazDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KonfAlkTartalmazController",
+    "Method": "Patch",
+    "RelativePath": "api/KonfAlkTartalmaz/{konfId}/{alkId}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "konfId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "alkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.KonfAlkTartalmazController\u002BKonfAlkTartalmazPatchDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KonfAlkTartalmazController",
+    "Method": "Delete",
+    "RelativePath": "api/KonfAlkTartalmaz/{konfId}/{alkId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "konfId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "alkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KonfiguracioController",
+    "Method": "Get",
+    "RelativePath": "api/Konfiguracio",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[BitKovacsAPI.Models.Konfiguracio, BitKovacsAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KonfiguracioController",
+    "Method": "Post",
+    "RelativePath": "api/Konfiguracio",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.KonfiguracioController\u002BKonfiguracioDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KonfiguracioController",
+    "Method": "Get",
+    "RelativePath": "api/Konfiguracio/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Konfiguracio",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KonfiguracioController",
+    "Method": "Put",
+    "RelativePath": "api/Konfiguracio/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.KonfiguracioController\u002BKonfiguracioDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KonfiguracioController",
+    "Method": "Patch",
+    "RelativePath": "api/Konfiguracio/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.KonfiguracioController\u002BKonfiguracioPatchDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KonfiguracioController",
+    "Method": "Delete",
+    "RelativePath": "api/Konfiguracio/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KuponController",
+    "Method": "Get",
+    "RelativePath": "api/Kupon",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[BitKovacsAPI.Models.Kupon, BitKovacsAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KuponController",
+    "Method": "Post",
+    "RelativePath": "api/Kupon",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.KuponController\u002BKuponDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KuponController",
+    "Method": "Get",
+    "RelativePath": "api/Kupon/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Kupon",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KuponController",
+    "Method": "Put",
+    "RelativePath": "api/Kupon/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.KuponController\u002BKuponDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KuponController",
+    "Method": "Patch",
+    "RelativePath": "api/Kupon/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.KuponController\u002BKuponPatchDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.KuponController",
+    "Method": "Delete",
+    "RelativePath": "api/Kupon/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.RendAlkMegrendelController",
+    "Method": "Get",
+    "RelativePath": "api/RendAlkMegrendel",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[BitKovacsAPI.Models.RendAlkMegrendel, BitKovacsAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.RendAlkMegrendelController",
+    "Method": "Post",
+    "RelativePath": "api/RendAlkMegrendel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.RendAlkMegrendelController\u002BRendAlkMegrendelDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.RendAlkMegrendelController",
+    "Method": "Get",
+    "RelativePath": "api/RendAlkMegrendel/{rendId}/{alkId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rendId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "alkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.RendAlkMegrendel",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.RendAlkMegrendelController",
+    "Method": "Put",
+    "RelativePath": "api/RendAlkMegrendel/{rendId}/{alkId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rendId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "alkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.RendAlkMegrendelController\u002BRendAlkMegrendelDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.RendAlkMegrendelController",
+    "Method": "Patch",
+    "RelativePath": "api/RendAlkMegrendel/{rendId}/{alkId}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rendId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "alkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.RendAlkMegrendelController\u002BRendAlkMegrendelPatchDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.RendAlkMegrendelController",
+    "Method": "Delete",
+    "RelativePath": "api/RendAlkMegrendel/{rendId}/{alkId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rendId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "alkId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.RendelesController",
+    "Method": "Get",
+    "RelativePath": "api/Rendeles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[BitKovacsAPI.Models.Rendeles, BitKovacsAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.RendelesController",
+    "Method": "Post",
+    "RelativePath": "api/Rendeles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.RendelesController\u002BRendelesDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.RendelesController",
+    "Method": "Get",
+    "RelativePath": "api/Rendeles/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Rendeles",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.RendelesController",
+    "Method": "Put",
+    "RelativePath": "api/Rendeles/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.RendelesController\u002BRendelesDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.RendelesController",
+    "Method": "Patch",
+    "RelativePath": "api/Rendeles/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.RendelesController\u002BRendelesPatchDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.RendelesController",
+    "Method": "Delete",
+    "RelativePath": "api/Rendeles/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

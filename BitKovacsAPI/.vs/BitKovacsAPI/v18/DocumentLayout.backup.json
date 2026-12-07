@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PROJEKT\\BitKovacsAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE7C09D-4293-49D9-9184-8B49BC243940}|BitKovacsAPI\\BitKovacsAPI.csproj|d:\\projekt\\bitkovacsapi\\bitkovacsapi\\controllers\\alkatreszcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FE7C09D-4293-49D9-9184-8B49BC243940}|BitKovacsAPI\\BitKovacsAPI.csproj|solutionrelative:bitkovacsapi\\controllers\\alkatreszcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AlkatreszController.cs",
+              "DocumentMoniker": "D:\\PROJEKT\\BitKovacsAPI\\BitKovacsAPI\\Controllers\\AlkatreszController.cs",
+              "RelativeDocumentMoniker": "BitKovacsAPI\\Controllers\\AlkatreszController.cs",
+              "ToolTip": "D:\\PROJEKT\\BitKovacsAPI\\BitKovacsAPI\\Controllers\\AlkatreszController.cs",
+              "RelativeToolTip": "BitKovacsAPI\\Controllers\\AlkatreszController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T09:20:30.38Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+@BitKovacsAPI_HostAddress = http://localhost:5010
+
+POST {{BitKovacsAPI_HostAddress}}/api/Login
+Content-Type: application/json
+
+{
+  "email": "admin@admin.hu",
+  "jelszo": "admin"
+}
+
+###
+
+GET {{BitKovacsAPI_HostAddress}}/api/Alkatresz
+Accept: application/json
+
+###
+
+GET {{BitKovacsAPI_HostAddress}}/api/Felhasznalo
+Authorization: Bearer <TOKEN>
+Accept: application/json
+
+###
+
+PATCH {{BitKovacsAPI_HostAddress}}/api/Alkatresz/1
+Authorization: Bearer <TOKEN>
+Content-Type: application/json
+
+{
+  "keszlet": 15,
+  "nettoAr": 49900
+}
+
+###
+
+PATCH {{BitKovacsAPI_HostAddress}}/api/Felhasznalo/1
+Authorization: Bearer <TOKEN>
+Content-Type: application/json
+
+{
+  "telefonszam": "+36301234567"
+}
+
+###
+
+PATCH {{BitKovacsAPI_HostAddress}}/api/Rendeles/1
+Authorization: Bearer <TOKEN>
+Content-Type: application/json
+
+{
+  "statusz": "Feldolgozás alatt"
+}
+
+###
