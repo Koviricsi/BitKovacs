@@ -133,20 +133,21 @@ CREATE TABLE `felhasznalo` (
   `email` varchar(255) NOT NULL,
   `szerepkor` varchar(30) NOT NULL DEFAULT 'User',
   `jelszo` blob NOT NULL,
-  `telefonszam` varchar(20) NOT NULL
+  `telefonszam` varchar(20) NOT NULL,
+  `token` text DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_hungarian_ci;
 
 --
 -- A tábla adatainak kiíratása `felhasznalo`
 --
 
-INSERT INTO `felhasznalo` (`id`, `vezeteknev`, `keresztnev`, `email`, `szerepkor`, `jelszo`, `telefonszam`) VALUES
-(1, 'Kovács', 'Bence', 'kovacs.bence@tesztmail.hu', 'User', 0x871b32b5f4e1b9ac25237dc7e4e175954c2dc6098aade48a8abefb585cbd53f2, '362012345'),
-(2, 'Horváth', 'Anna', 'horvath.anna@tesztmail.hu', 'User', 0x871b32b5f4e1b9ac25237dc7e4e175954c2dc6098aade48a8abefb585cbd53f2, '363098765'),
-(3, 'Tóth', 'Gábor', 'toth.gabor@tesztmail.hu', 'User', 0x871b32b5f4e1b9ac25237dc7e4e175954c2dc6098aade48a8abefb585cbd53f2, '367055512'),
-(4, 'Varga', 'Dániel', 'varga.dani@tesztmail.hu', 'User', 0x871b32b5f4e1b9ac25237dc7e4e175954c2dc6098aade48a8abefb585cbd53f2, '363044433'),
-(5, 'Balogh', 'Zoltán', 'balogh.zoli@tesztmail.hu', 'User', 0x871b32b5f4e1b9ac25237dc7e4e175954c2dc6098aade48a8abefb585cbd53f2, '362077788'),
-(6, 'Admin', 'Rendszergazda', 'admin@admin.hu', 'Admin', 0x8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918, '363000000');
+INSERT INTO `felhasznalo` (`id`, `vezeteknev`, `keresztnev`, `email`, `szerepkor`, `jelszo`, `telefonszam`, `token`) VALUES
+(1, 'Kovács', 'Bence', 'kovacs.bence@tesztmail.hu', 'User', 0x871b32b5f4e1b9ac25237dc7e4e175954c2dc6098aade48a8abefb585cbd53f2, '362012345', NULL),
+(2, 'Horváth', 'Anna', 'horvath.anna@tesztmail.hu', 'User', 0x871b32b5f4e1b9ac25237dc7e4e175954c2dc6098aade48a8abefb585cbd53f2, '363098765', NULL),
+(3, 'Tóth', 'Gábor', 'toth.gabor@tesztmail.hu', 'User', 0x871b32b5f4e1b9ac25237dc7e4e175954c2dc6098aade48a8abefb585cbd53f2, '367055512', NULL),
+(4, 'Varga', 'Dániel', 'varga.dani@tesztmail.hu', 'User', 0x871b32b5f4e1b9ac25237dc7e4e175954c2dc6098aade48a8abefb585cbd53f2, '363044433', NULL),
+(5, 'Balogh', 'Zoltán', 'balogh.zoli@tesztmail.hu', 'User', 0x871b32b5f4e1b9ac25237dc7e4e175954c2dc6098aade48a8abefb585cbd53f2, '362077788', NULL),
+(6, 'Admin', 'Rendszergazda', 'admin@admin.hu', 'Admin', 0x8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918, '363000000', NULL);
 
 -- --------------------------------------------------------
 
