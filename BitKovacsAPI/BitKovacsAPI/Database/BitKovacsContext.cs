@@ -64,6 +64,7 @@ namespace BitKovacsAPI.Database
                 entity.Property(e => e.Szerepkor).HasColumnName("szerepkor");
                 entity.Property(e => e.Jelszo).HasColumnName("jelszo");
                 entity.Property(e => e.Telefonszam).HasColumnName("telefonszam");
+                entity.Property(e => e.Token).HasColumnName("token");
             });
 
             modelBuilder.Entity<FelhAlkVelemenyez>(entity =>

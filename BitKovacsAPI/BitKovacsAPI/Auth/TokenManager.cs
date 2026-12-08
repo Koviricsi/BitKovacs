@@ -83,17 +83,5 @@ namespace BitKovacsAPI.Auth
 
             return new JwtSecurityTokenHandler().WriteToken(token);
         }
-
-        public void RemoveToken(string? header)
-        {
-            var parts = header?.Split(" ");
-            if (parts == null || parts.Length < 2 || parts[0] != "Bearer")
-            {
-                throw new ApplicationException("Érvénytelen token!");
-            }
-            var token = parts[1];
-
-            //Nincs befejezve
-        }
     }
 }

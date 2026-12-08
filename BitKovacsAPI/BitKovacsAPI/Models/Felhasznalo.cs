@@ -9,5 +9,6 @@
         public string? Szerepkor { get; set; }
         public byte[]? Jelszo { get; set; }
         public string? Telefonszam { get; set; }
+        public string? Token { get; set; }
     }
 }

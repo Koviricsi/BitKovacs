@@ -2,6 +2,7 @@ using BitKovacsAPI.Auth;
 using BitKovacsAPI.Database;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using System.Security.Claims;
 
 namespace BitKovacsAPI.Controllers
 {
@@ -39,6 +40,9 @@ namespace BitKovacsAPI.Controllers
                 return Unauthorized();
 
             var token = _tokenManager.GenerateToken(user);
+            user.Token = token;
+            _ctx.SaveChanges();
+
             return Ok(token);
         }
 
@@ -46,7 +50,21 @@ namespace BitKovacsAPI.Controllers
         [HttpDelete]
         public ActionResult Logout()
         {
-            _tokenManager.RemoveToken(Request.Headers.Authorization);
+            var userIdString = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (!int.TryParse(userIdString, out int userId))
+            {
+                return Unauthorized();
+            }
+
+            var user = _ctx.Felhasznalo.Find(userId);
+            if (user == null)
+            {
+                return NotFound();
+            }
+
+            user.Token = null;
+            _ctx.SaveChanges();
+
             return Ok();
         }
     }

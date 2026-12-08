@@ -4,6 +4,7 @@ using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Models;
+using System.Security.Claims;
 using System.Text;
 
 namespace BitKovacsAPI
@@ -16,17 +17,17 @@ namespace BitKovacsAPI
             AddJwtAuthentication(builder);
 
             // Add services to the container.
-            var corsPolicy = "CorsPolicy";
+            var corsPolicy = "corsPolicy";
 
             builder.Services.AddCors(opt =>
             {
                 opt.AddPolicy(name: corsPolicy,
-                              policy =>
-                              {
-                                  policy.WithOrigins("http://127.0.0.1:5500")
-                                        .AllowAnyHeader()
-                                        .AllowAnyMethod();
-                              });
+                    policy =>
+                    {
+                        policy.AllowAnyOrigin()
+                              .AllowAnyHeader()
+                              .AllowAnyMethod();
+                    });
             });
 
             builder.Services.AddDbContext<BitKovacsContext>(opt =>
@@ -84,6 +85,31 @@ namespace BitKovacsAPI
                         ValidIssuer = issuer,
                         ValidAudience = audience,
                         IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(secretKey))
+                    };
+
+                    options.Events = new JwtBearerEvents
+                    {
+                        OnTokenValidated = async context =>
+                        {
+                            var dbContext = context.HttpContext.RequestServices.GetRequiredService<BitKovacsContext>();
+                            var userIdString = context.Principal?.FindFirstValue(ClaimTypes.NameIdentifier);
+
+                            var authHeader = context.Request.Headers.Authorization.ToString();
+                            var incomingToken = authHeader.StartsWith("Bearer ") ? authHeader["Bearer ".Length..].Trim() : null;
+
+                            if (int.TryParse(userIdString, out int userId))
+                            {
+                                var user = await dbContext.Felhasznalo.FindAsync(userId);
+                                if (user == null || string.IsNullOrEmpty(user.Token) || user.Token != incomingToken)
+                                {
+                                    context.Fail("A token érvénytelen vagy a felhasználó kijelentkezett.");
+                                }
+                            }
+                            else
+                            {
+                                context.Fail("Érvénytelen token adatok.");
+                            }
+                        }
                     };
                 });
             builder.Services.AddAuthorization(options =>
