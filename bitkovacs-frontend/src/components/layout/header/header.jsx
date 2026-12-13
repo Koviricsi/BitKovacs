@@ -13,6 +13,9 @@ const subtitles = {
   "MI Konfigurátor": "Tervezz gépet okosan!",
   Alkatrészek: "Válogass a legjobb hardverek közül!",
   Konfigurációk: "Nézd meg mások alkotásait!",
+  Bejelentkezés: "Jelentkezz be a fiókodba!",
+  Fiók: "Adataid és korábbi rendeléseid",
+  Kosár: "Ellenőrizd a kiválasztott alkatrészeket és add le a rendelést!",
 };
 
 function generateScatteredImages() {

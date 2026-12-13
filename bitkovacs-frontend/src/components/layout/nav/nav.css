@@ -4,11 +4,12 @@ nav {
   top: 0;
   z-index: 1000;
   width: 100%;
-  min-height: 130px;
-  height: 130px;
+  min-height: 110px;
+  height: auto;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   overflow: hidden;
   background-color: var(--dark-blue);
 }
@@ -20,12 +21,13 @@ nav {
   height: 100%;
 }
 .nav-buttons-container {
-  padding-right: 20px;
-  gap: 20px;
+  padding-right: 16px;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 .nav-links,
 .nav-buttons {
-  padding-inline: 30px;
+  padding-inline: 18px;
   display: flex;
   align-items: center;
   cursor: pointer;
@@ -33,7 +35,7 @@ nav {
 }
 .nav-links {
   color: var(--white);
-  height: 100%;
+  min-height: 110px;
   justify-content: center;
   flex-direction: column;
   gap: 4px;
@@ -54,10 +56,10 @@ nav {
   }
 }
 .nav-links h3 {
-  font-size: 25px;
+  font-size: 21px;
 }
 .nav-links span {
-  font-size: 35px;
+  font-size: 32px;
   order: 0;
   border: solid white 3px;
   border-radius: 50%;
@@ -70,10 +72,10 @@ nav {
   justify-content: space-around;
   gap: 10px;
   background-color: var(--dark-blue);
-  border: solid var(--white) 4px;
-  border-radius: 20px;
+  border: solid var(--white) 3px;
+  border-radius: 18px;
   padding-block: 8px;
-  margin: 10px;
+  margin: 6px;
   position: relative;
   transition: all 0.2s;
   &:is(:hover, :active, :focus) {
@@ -84,11 +86,16 @@ nav {
     font-variation-settings: "FILL" 1;
   }
 }
+.nav-buttons.active {
+  color: var(--dark-blue);
+  background-color: var(--white);
+}
 .nav-buttons h3 {
-  font-size: 25px;
+  font-size: 20px;
+  white-space: nowrap;
 }
 .nav-buttons span {
-  font-size: 30px;
+  font-size: 26px;
   font-variation-settings: "FILL" 0;
   transition: all 0.2s;
 }
@@ -101,6 +108,26 @@ nav {
   animation-timing-function: linear;
   animation-duration: 8s;
   animation-iteration-count: infinite;
+}
+.nav-user-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--baby-blue);
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 6px 12px;
+  border: 2px solid var(--light-blue);
+  border-radius: 16px;
+  background-color: rgba(255, 255, 255, 0.08);
+  white-space: nowrap;
+}
+.nav-user-badge span.material-symbols-outlined {
+  font-size: 22px;
+}
+.nav-logout-btn {
+  border-color: var(--baby-blue);
 }
 .active > span {
   font-variation-settings: "FILL" 1;

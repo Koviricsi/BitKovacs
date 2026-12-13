@@ -1,4 +1,135 @@
-.partGridContainer{
-    width: 100%;
-    height: 100%;
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+
+.partGridContainer {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 36px 32px 56px;
+}
+
+.partGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 24px;
+}
+
+.partCard {
+  background-color: var(--white);
+  border: 3px solid var(--dark-blue);
+  border-radius: 24px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 6px 6px 0 var(--dark-blue);
+}
+
+.partCardCategory {
+  font-family: "Sansation", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--dark-blue);
+  background-color: var(--baby-blue);
+  border: 2px solid var(--dark-blue);
+  padding: 4px 12px;
+  border-radius: 20px;
+  align-self: flex-start;
+}
+
+.partCardTitle {
+  font-family: "Sansation", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dark-blue);
+  line-height: 1.3;
+  flex-grow: 1;
+}
+
+.partCardStock {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.partCardStock.out {
+  color: #b91c1c;
+}
+
+.partCardPriceBlock {
+  border-top: 2px solid var(--baby-blue);
+  padding-top: 12px;
+}
+
+.partCardBrutto {
+  font-family: "Sansation", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--dark-blue);
+}
+
+.partCardNetto {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--blue);
+}
+
+.partCardButton {
+  margin-top: 6px;
+  padding: 10px 18px;
+  border: 3px solid var(--blue);
+  border-radius: 25px;
+  background-color: var(--blue);
+  color: var(--white);
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  filter: drop-shadow(3px 3px 3px var(--dark-blue));
+  cursor: pointer;
+}
+
+.partCardButton:hover:not(:disabled) {
+  background-color: var(--white);
+  color: var(--blue);
+}
+
+.partCardButton.added {
+  background-color: var(--dark-blue);
+  border-color: var(--dark-blue);
+  color: var(--baby-blue);
+}
+
+.partCardButton:disabled {
+  background-color: #9ca3af;
+  border-color: #6b7280;
+  filter: none;
+  cursor: not-allowed;
+}
+
+.partGridMessage {
+  text-align: center;
+  padding: 32px;
+  font-family: "Sansation", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--dark-blue);
+  background-color: var(--white);
+  border: 3px solid var(--dark-blue);
+  border-radius: 24px;
+  box-shadow: 6px 6px 0 var(--dark-blue);
+}
+
+.partGridError {
+  text-align: center;
+  padding: 20px;
+  font-family: "Sansation", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #991b1b;
+  background-color: #fee2e2;
+  border: 3px solid #991b1b;
+  border-radius: 20px;
 }

@@ -4,16 +4,16 @@
 winexe
 C#
 .cs
-D:\PROJEKT\BitKovacsAdmin\BitKovacsAdmin\obj\Debug\net10.0-windows\
+B:\Github\BitKovacs\BitKovacsAdmin\BitKovacsAdmin\obj\Debug\net10.0-windows\
 BitKovacsAdmin
 none
 false
 TRACE;DEBUG;NET;NET10_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NET10_0_OR_GREATER;NETCOREAPP1_0_OR_GREATER;NETCOREAPP1_1_OR_GREATER;NETCOREAPP2_0_OR_GREATER;NETCOREAPP2_1_OR_GREATER;NETCOREAPP2_2_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
-D:\PROJEKT\BitKovacsAdmin\BitKovacsAdmin\App.xaml
+B:\Github\BitKovacs\BitKovacsAdmin\BitKovacsAdmin\App.xaml
 12693111463
 
 27-1609263410
-206532413414
+206-674801563
 LoginWindow.xaml;MainWindow.xaml;Views\AlkatreszView.xaml;Views\CimView.xaml;Views\FelhAlkVelemenyezView.xaml;Views\FelhasznaloView.xaml;Views\KategoriaView.xaml;Views\KonfAlkTartalmazView.xaml;Views\KonfiguracioView.xaml;Views\KuponView.xaml;Views\RendAlkMegrendelView.xaml;Views\RendelesView.xaml;
 
 False

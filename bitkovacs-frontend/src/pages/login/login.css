@@ -1,0 +1,121 @@
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+
+.loginPage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 16px;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 440px;
+  background-color: var(--white);
+  border: 3px solid var(--dark-blue);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 6px 6px 0 var(--dark-blue);
+}
+
+.loginCard h2 {
+  font-family: "Sansation", sans-serif;
+  font-size: 28px;
+  color: var(--dark-blue);
+  margin-bottom: 6px;
+}
+
+.loginSubtitle {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 14px;
+  color: var(--blue);
+  margin-bottom: 20px;
+}
+
+.loginError {
+  background-color: #fee2e2;
+  border: 2px solid #991b1b;
+  color: #991b1b;
+  padding: 12px;
+  border-radius: 14px;
+  font-family: "Sansation", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.loginField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.loginField label {
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--dark-blue);
+}
+
+.loginField input {
+  padding: 10px 12px;
+  border: 2px solid var(--dark-blue);
+  border-radius: 12px;
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 15px;
+}
+
+.loginField input:focus {
+  outline: none;
+  border-color: var(--blue);
+}
+
+.loginActions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.loginSubmitBtn {
+  padding: 12px;
+  border: 3px solid var(--blue);
+  border-radius: 25px;
+  background-color: var(--blue);
+  color: var(--white);
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  filter: drop-shadow(3px 3px 3px var(--dark-blue));
+}
+
+.loginSubmitBtn:hover:not(:disabled) {
+  background-color: var(--white);
+  color: var(--blue);
+}
+
+.loginSubmitBtn:disabled {
+  background-color: #9ca3af;
+  border-color: #6b7280;
+  filter: none;
+  cursor: not-allowed;
+}
+
+.loginBackBtn {
+  padding: 10px;
+  border: 3px solid var(--dark-blue);
+  border-radius: 25px;
+  background-color: transparent;
+  color: var(--dark-blue);
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+}
+
+.loginBackBtn:hover {
+  background-color: var(--baby-blue);
+}

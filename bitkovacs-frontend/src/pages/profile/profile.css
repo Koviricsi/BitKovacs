@@ -1,0 +1,368 @@
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+
+.profilePage {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 36px 20px 56px;
+}
+
+.profileGrid {
+  display: grid;
+  grid-template-columns: minmax(300px, 420px) 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.profileLeftColumn,
+.profileRightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (max-width: 920px) {
+  .profileGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.profileCard {
+  background-color: var(--white);
+  border: 3px solid var(--dark-blue);
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: 6px 6px 0 var(--dark-blue);
+}
+
+.profileCard h2 {
+  font-family: "Sansation", sans-serif;
+  font-size: 26px;
+  color: var(--dark-blue);
+  margin-bottom: 18px;
+  border-bottom: 2px solid var(--baby-blue);
+  padding-bottom: 10px;
+}
+
+.profileCardHeaderRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 2px solid var(--baby-blue);
+  padding-bottom: 10px;
+  margin-bottom: 18px;
+}
+
+.profileCardHeaderRow h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.profileInfoList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 16px;
+  color: var(--dark-blue);
+  margin-bottom: 22px;
+}
+
+.profileActions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profilePrimaryBtn {
+  padding: 10px 20px;
+  border: 3px solid var(--blue);
+  border-radius: 25px;
+  background-color: var(--blue);
+  color: var(--white);
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  filter: drop-shadow(3px 3px 3px var(--dark-blue));
+}
+
+.profilePrimaryBtn:hover:not(:disabled) {
+  background-color: var(--white);
+  color: var(--blue);
+}
+
+.profilePrimaryBtn:disabled {
+  background-color: #9ca3af;
+  border-color: #6b7280;
+  filter: none;
+  cursor: not-allowed;
+}
+
+.profileSecondaryBtn {
+  padding: 10px 20px;
+  border: 3px solid var(--dark-blue);
+  border-radius: 25px;
+  background-color: transparent;
+  color: var(--dark-blue);
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.profileSecondaryBtn:hover {
+  background-color: var(--baby-blue);
+}
+
+.profileSmallBtn {
+  padding: 6px 14px;
+  border: 2px solid var(--dark-blue);
+  border-radius: 20px;
+  background-color: var(--baby-blue);
+  color: var(--dark-blue);
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.profileSmallBtn:hover {
+  background-color: var(--dark-blue);
+  color: var(--white);
+}
+
+.profileLogoutBtn {
+  padding: 10px 20px;
+  border: 3px solid #b91c1c;
+  border-radius: 25px;
+  background-color: #b91c1c;
+  color: var(--white);
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.profileLogoutBtn:hover {
+  background-color: var(--white);
+  color: #b91c1c;
+}
+
+.profileError {
+  background-color: #fee2e2;
+  border: 2px solid #991b1b;
+  color: #991b1b;
+  padding: 12px;
+  border-radius: 14px;
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.profileSuccess {
+  background-color: #dcfce7;
+  border: 2px solid #166534;
+  color: #166534;
+  padding: 12px;
+  border-radius: 14px;
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.profileEmptyBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.profileEmptyText {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--dark-blue);
+}
+
+.profileAddressesList,
+.profileOrdersList,
+.profileReviewsList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.profileAddressItem {
+  border: 2px solid var(--dark-blue);
+  border-radius: 16px;
+  padding: 14px 16px;
+  background-color: #f8fbff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.profileAddressMain {
+  font-family: "Sansation", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--dark-blue);
+}
+
+.profileAddressSub {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 13px;
+  color: var(--blue);
+  margin-top: 2px;
+}
+
+.profileAddressForm {
+  border: 2px solid var(--blue);
+  border-radius: 18px;
+  padding: 16px;
+  background-color: #eef4ff;
+  margin-bottom: 18px;
+}
+
+.profileAddressForm h3 {
+  font-family: "Sansation", sans-serif;
+  font-size: 18px;
+  color: var(--dark-blue);
+  margin-bottom: 12px;
+}
+
+.profileFormGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+@media (max-width: 520px) {
+  .profileFormGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.profileFormGrid label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: "Sansation", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--dark-blue);
+}
+
+.profileFormGrid input {
+  padding: 8px 10px;
+  border: 2px solid var(--dark-blue);
+  border-radius: 10px;
+  background-color: var(--white);
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 14px;
+}
+
+.profileFormActions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.profileOrderItem,
+.profileReviewItem {
+  border: 2px solid var(--dark-blue);
+  border-radius: 18px;
+  padding: 16px 18px;
+  background-color: #f8fbff;
+}
+
+.profileOrderHeader,
+.profileReviewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.profileOrderId,
+.profileReviewProduct {
+  font-family: "Sansation", sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--dark-blue);
+}
+
+.profileOrderStatus,
+.profileRatingBadge {
+  font-family: "Sansation", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background-color: var(--baby-blue);
+  color: var(--dark-blue);
+  border: 2px solid var(--dark-blue);
+}
+
+.profileReviewBadges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.profileFavoriteBadge {
+  font-family: "Sansation", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background-color: #fef3c7;
+  color: #92400e;
+  border: 2px solid #92400e;
+}
+
+.profileOrderMeta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 6px 14px;
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 14px;
+  color: var(--dark-blue);
+}
+
+.profileOrderBrutto {
+  color: var(--blue);
+  font-size: 15px;
+}
+
+.profileOrderSubItems {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 2px solid var(--baby-blue);
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 14px;
+  color: var(--dark-blue);
+}
+
+.profileOrderSubItems ul {
+  margin-top: 6px;
+  padding-left: 18px;
+  list-style: disc;
+}
+
+.profileReviewText {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 15px;
+  color: var(--dark-blue);
+  margin-bottom: 8px;
+}
+
+.profileReviewDate {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 13px;
+  color: var(--blue);
+}

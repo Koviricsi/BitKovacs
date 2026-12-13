@@ -2118,23 +2118,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Kovi Richard\\.nuget\\packages\\": {},
+    "C:\\Users\\richa\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Github\\BitKovacs\\BitKovacsAPI\\BitKovacsAPI\\BitKovacsAPI.csproj",
+      "projectUniqueName": "B:\\Github\\BitKovacs\\BitKovacsAPI\\BitKovacsAPI\\BitKovacsAPI.csproj",
       "projectName": "BitKovacsAPI",
-      "projectPath": "D:\\Github\\BitKovacs\\BitKovacsAPI\\BitKovacsAPI\\BitKovacsAPI.csproj",
-      "packagesPath": "C:\\Users\\Kovi Richard\\.nuget\\packages\\",
-      "outputPath": "D:\\Github\\BitKovacs\\BitKovacsAPI\\BitKovacsAPI\\obj\\",
+      "projectPath": "B:\\Github\\BitKovacs\\BitKovacsAPI\\BitKovacsAPI\\BitKovacsAPI.csproj",
+      "packagesPath": "C:\\Users\\richa\\.nuget\\packages\\",
+      "outputPath": "B:\\Github\\BitKovacs\\BitKovacsAPI\\BitKovacsAPI\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Kovi Richard\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\richa\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -2163,7 +2163,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "10.0.400"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net8.0": {
@@ -2210,7 +2210,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

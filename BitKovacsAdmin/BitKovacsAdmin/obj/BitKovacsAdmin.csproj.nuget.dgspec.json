@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\PROJEKT\\BitKovacsAdmin\\BitKovacsAdmin\\BitKovacsAdmin.csproj": {}
+    "B:\\Github\\BitKovacs\\BitKovacsAdmin\\BitKovacsAdmin\\BitKovacsAdmin.csproj": {}
   },
   "projects": {
-    "D:\\PROJEKT\\BitKovacsAdmin\\BitKovacsAdmin\\BitKovacsAdmin.csproj": {
+    "B:\\Github\\BitKovacs\\BitKovacsAdmin\\BitKovacsAdmin\\BitKovacsAdmin.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\PROJEKT\\BitKovacsAdmin\\BitKovacsAdmin\\BitKovacsAdmin.csproj",
+        "projectUniqueName": "B:\\Github\\BitKovacs\\BitKovacsAdmin\\BitKovacsAdmin\\BitKovacsAdmin.csproj",
         "projectName": "BitKovacsAdmin",
-        "projectPath": "D:\\PROJEKT\\BitKovacsAdmin\\BitKovacsAdmin\\BitKovacsAdmin.csproj",
-        "packagesPath": "C:\\Users\\Kovi Richard\\.nuget\\packages\\",
-        "outputPath": "D:\\PROJEKT\\BitKovacsAdmin\\BitKovacsAdmin\\obj\\",
+        "projectPath": "B:\\Github\\BitKovacs\\BitKovacsAdmin\\BitKovacsAdmin\\BitKovacsAdmin.csproj",
+        "packagesPath": "C:\\Users\\richa\\.nuget\\packages\\",
+        "outputPath": "B:\\Github\\BitKovacs\\BitKovacsAdmin\\BitKovacsAdmin\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Kovi Richard\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\richa\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -46,7 +46,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0-windows": {
@@ -71,7 +71,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

@@ -1,16 +1,29 @@
-.partsHeader{
-    width: 100%;
-    height: 10dvh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: var(--light-blue);
-    color: var(--white);
-    font-family: "Inria Sans", sans-serif;
+@import url("https://fonts.googleapis.com/css2?family=Bangers&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+
+.partsHeader {
+  width: 100%;
+  min-height: 80px;
+  padding: 18px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(90deg, var(--dark-blue), var(--blue));
+  border-bottom: 4px solid var(--dark-blue);
+  color: var(--white);
 }
-.partsWrapper{
-    display: flex;
-    width: 100%;
-    height: 100%;
-    position: relative;
+
+.partsHeader h1 {
+  font-family: "Bangers", system-ui;
+  font-size: 36px;
+  letter-spacing: 3px;
+  color: var(--white);
+  text-shadow: 2px 2px var(--light-blue);
+}
+
+.partsWrapper {
+  display: flex;
+  width: 100%;
+  min-height: 60dvh;
+  padding-top: 20px;
+  position: relative;
 }

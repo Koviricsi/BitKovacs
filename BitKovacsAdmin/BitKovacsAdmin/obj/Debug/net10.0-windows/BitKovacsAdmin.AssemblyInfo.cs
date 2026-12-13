@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BitKovacsAdmin")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c4796f385111f321f18d905a075a212511eb190")]
 [assembly: System.Reflection.AssemblyProductAttribute("BitKovacsAdmin")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BitKovacsAdmin")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

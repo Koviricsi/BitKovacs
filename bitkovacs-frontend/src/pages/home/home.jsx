@@ -1,4 +1,4 @@
-import Landing from "../../components/ui/landing/landing.jsx"
+import Landing from "../../components/ui/landing/landing.jsx";
 import Showcase from "../../components/ui/showcase/Showcase.jsx";
 
 import Anvil from "../../components/other/anvil/anvil.jsx";
