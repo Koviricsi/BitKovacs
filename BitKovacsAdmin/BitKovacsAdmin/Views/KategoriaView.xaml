@@ -1,0 +1,47 @@
+<UserControl x:Class="BitKovacsAdmin.Views.KategoriaView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Margin="8">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="340"/>
+        </Grid.ColumnDefinitions>
+
+        <DockPanel Grid.Column="0" Margin="0,0,8,0">
+            <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,6">
+                <Button Content="Frissítés" Padding="10,4" Click="BtnFrissites_Click"/>
+            </StackPanel>
+            <DataGrid x:Name="dgAdatok"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      SelectionMode="Single"
+                      SelectionChanged="DgAdatok_SelectionChanged">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="60"/>
+                    <DataGridTextColumn Header="Név" Binding="{Binding Nev}" Width="*"/>
+                    <DataGridTextColumn Header="Szülő kategória" Binding="{Binding SzuloNev}" Width="220"/>
+                    <DataGridTextColumn Header="Szülő ID" Binding="{Binding SzuloId}" Width="80"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </DockPanel>
+
+        <ScrollViewer Grid.Column="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="4,0,4,0">
+                <Label Content="Név:"/>
+                <TextBox x:Name="tbNev"/>
+
+                <Label Content="Szülő kategória:" Margin="0,6,0,0"/>
+                <ComboBox x:Name="cbSzulo"
+                          DisplayMemberPath="Megnevezes"
+                          SelectedValuePath="Id"/>
+
+                <WrapPanel Margin="0,12,0,0">
+                    <Button Content="Létrehozás" Padding="10,4" Margin="0,0,6,6" Click="BtnLetrehozas_Click"/>
+                    <Button Content="Módosítás" Padding="10,4" Margin="0,0,6,6" Click="BtnModositas_Click"/>
+                    <Button Content="Törlés" Padding="10,4" Margin="0,0,6,6" Click="BtnTorles_Click"/>
+                    <Button Content="Mezők törlése" Padding="10,4" Margin="0,0,6,6" Click="BtnMezokTorlese_Click"/>
+                </WrapPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>

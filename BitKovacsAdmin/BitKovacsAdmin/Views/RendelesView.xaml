@@ -1,0 +1,87 @@
+<UserControl x:Class="BitKovacsAdmin.Views.RendelesView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Margin="8">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="340"/>
+        </Grid.ColumnDefinitions>
+
+        <DockPanel Grid.Column="0" Margin="0,0,8,0">
+            <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,6">
+                <Button Content="Frissítés" Padding="10,4" Click="BtnFrissites_Click"/>
+            </StackPanel>
+            <DataGrid x:Name="dgAdatok"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      SelectionMode="Single"
+                      SelectionChanged="DgAdatok_SelectionChanged">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="45"/>
+                    <DataGridTextColumn Header="Felhasználó" Binding="{Binding FelhasznaloNev}" Width="170"/>
+                    <DataGridTextColumn Header="Státusz" Binding="{Binding Statusz}" Width="115"/>
+                    <DataGridTextColumn Header="Nettó összeg" Binding="{Binding NettoOsszeg}" Width="85"/>
+                    <DataGridTextColumn Header="Bruttó összeg" Binding="{Binding BruttoOsszeg}" Width="85"/>
+                    <DataGridTextColumn Header="Kupon" Binding="{Binding KuponKod}" Width="90"/>
+                    <DataGridTextColumn Header="Szállítási cím" Binding="{Binding SzallitasiCimSzoveg}" Width="180"/>
+                    <DataGridTextColumn Header="Számlázási cím" Binding="{Binding SzamlazasiCimSzoveg}" Width="180"/>
+                    <DataGridTextColumn Header="Rendelés dátuma" Binding="{Binding RendelesDatum, StringFormat=yyyy.MM.dd HH:mm}" Width="125"/>
+                    <DataGridTextColumn Header="Fizetési mód" Binding="{Binding FizetesiMod}" Width="105"/>
+                    <DataGridTextColumn Header="Szállítási mód" Binding="{Binding SzallitasiMod}" Width="105"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </DockPanel>
+
+        <ScrollViewer Grid.Column="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="4,0,4,0">
+                <Label Content="Felhasználó:"/>
+                <ComboBox x:Name="cbFelhasznalo"
+                          DisplayMemberPath="MegjelenesNev"
+                          SelectedValuePath="Id"/>
+
+                <Label Content="Státusz:" Margin="0,6,0,0"/>
+                <ComboBox x:Name="cbStatusz"/>
+
+                <Label Content="Kupon (opcionális):" Margin="0,6,0,0"/>
+                <ComboBox x:Name="cbKupon"
+                          DisplayMemberPath="Megnevezes"
+                          SelectedValuePath="Id"/>
+
+                <Label Content="Szállítási cím (opcionális):" Margin="0,6,0,0"/>
+                <ComboBox x:Name="cbSzalCim"
+                          DisplayMemberPath="Megnevezes"
+                          SelectedValuePath="Id"/>
+
+                <Label Content="Számlázási cím (opcionális):" Margin="0,6,0,0"/>
+                <ComboBox x:Name="cbSzamCim"
+                          DisplayMemberPath="Megnevezes"
+                          SelectedValuePath="Id"/>
+
+                <Label Content="Nettó összeg:" Margin="0,6,0,0"/>
+                <TextBox x:Name="tbNettoOsszeg" Text="0"/>
+
+                <Label Content="Bruttó összeg:" Margin="0,6,0,0"/>
+                <TextBox x:Name="tbBruttoOsszeg" Text="0"/>
+
+                <Label Content="Rendelés dátuma (opcionális):" Margin="0,6,0,0"/>
+                <DockPanel>
+                    <Button DockPanel.Dock="Right" Content="Töröl" Padding="8,2" Margin="6,0,0,0" Click="BtnDatumTorol_Click"/>
+                    <DatePicker x:Name="dpRendelesDatum"/>
+                </DockPanel>
+
+                <Label Content="Fizetési mód (opcionális):" Margin="0,6,0,0"/>
+                <TextBox x:Name="tbFizetesiMod"/>
+
+                <Label Content="Szállítási mód (opcionális):" Margin="0,6,0,0"/>
+                <TextBox x:Name="tbSzallitasiMod"/>
+
+                <WrapPanel Margin="0,12,0,0">
+                    <Button Content="Létrehozás" Padding="10,4" Margin="0,0,6,6" Click="BtnLetrehozas_Click"/>
+                    <Button Content="Módosítás" Padding="10,4" Margin="0,0,6,6" Click="BtnModositas_Click"/>
+                    <Button Content="Törlés" Padding="10,4" Margin="0,0,6,6" Click="BtnTorles_Click"/>
+                    <Button Content="Mezők törlése" Padding="10,4" Margin="0,0,6,6" Click="BtnMezokTorlese_Click"/>
+                </WrapPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>

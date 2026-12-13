@@ -50,24 +50,41 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/AlkatreszDto"
+                "$ref": "#/components/schemas/AlkatreszDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/AlkatreszDto"
+                "$ref": "#/components/schemas/AlkatreszDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/AlkatreszDto"
+                "$ref": "#/components/schemas/AlkatreszDTO"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Alkatresz"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Alkatresz"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Alkatresz"
+                }
+              }
+            }
           }
         }
       }
@@ -130,17 +147,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/AlkatreszDto"
+                "$ref": "#/components/schemas/AlkatreszDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/AlkatreszDto"
+                "$ref": "#/components/schemas/AlkatreszDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/AlkatreszDto"
+                "$ref": "#/components/schemas/AlkatreszDTO"
               }
             }
           }
@@ -170,17 +187,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/AlkatreszPatchDto"
+                "$ref": "#/components/schemas/AlkatreszDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/AlkatreszPatchDto"
+                "$ref": "#/components/schemas/AlkatreszDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/AlkatreszPatchDto"
+                "$ref": "#/components/schemas/AlkatreszDTO"
               }
             }
           }
@@ -258,24 +275,41 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/CimDto"
+                "$ref": "#/components/schemas/CimDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/CimDto"
+                "$ref": "#/components/schemas/CimDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/CimDto"
+                "$ref": "#/components/schemas/CimDTO"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cim"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cim"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cim"
+                }
+              }
+            }
           }
         }
       }
@@ -338,17 +372,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/CimDto"
+                "$ref": "#/components/schemas/CimDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/CimDto"
+                "$ref": "#/components/schemas/CimDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/CimDto"
+                "$ref": "#/components/schemas/CimDTO"
               }
             }
           }
@@ -378,17 +412,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/CimPatchDto"
+                "$ref": "#/components/schemas/CimDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/CimPatchDto"
+                "$ref": "#/components/schemas/CimDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/CimPatchDto"
+                "$ref": "#/components/schemas/CimDTO"
               }
             }
           }
@@ -466,24 +500,41 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/VelemenyDto"
+                "$ref": "#/components/schemas/VelemenyDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/VelemenyDto"
+                "$ref": "#/components/schemas/VelemenyDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/VelemenyDto"
+                "$ref": "#/components/schemas/VelemenyDTO"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/FelhAlkVelemenyez"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FelhAlkVelemenyez"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FelhAlkVelemenyez"
+                }
+              }
+            }
           }
         }
       }
@@ -564,17 +615,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/VelemenyDto"
+                "$ref": "#/components/schemas/VelemenyDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/VelemenyDto"
+                "$ref": "#/components/schemas/VelemenyDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/VelemenyDto"
+                "$ref": "#/components/schemas/VelemenyDTO"
               }
             }
           }
@@ -613,17 +664,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/VelemenyPatchDto"
+                "$ref": "#/components/schemas/VelemenyDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/VelemenyPatchDto"
+                "$ref": "#/components/schemas/VelemenyDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/VelemenyPatchDto"
+                "$ref": "#/components/schemas/VelemenyDTO"
               }
             }
           }
@@ -710,24 +761,41 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/FelhasznaloDto"
+                "$ref": "#/components/schemas/FelhasznaloDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/FelhasznaloDto"
+                "$ref": "#/components/schemas/FelhasznaloDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/FelhasznaloDto"
+                "$ref": "#/components/schemas/FelhasznaloDTO"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Felhasznalo"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Felhasznalo"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Felhasznalo"
+                }
+              }
+            }
           }
         }
       }
@@ -790,17 +858,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/FelhasznaloDto"
+                "$ref": "#/components/schemas/FelhasznaloDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/FelhasznaloDto"
+                "$ref": "#/components/schemas/FelhasznaloDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/FelhasznaloDto"
+                "$ref": "#/components/schemas/FelhasznaloDTO"
               }
             }
           }
@@ -830,17 +898,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/FelhasznaloPatchDto"
+                "$ref": "#/components/schemas/FelhasznaloDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/FelhasznaloPatchDto"
+                "$ref": "#/components/schemas/FelhasznaloDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/FelhasznaloPatchDto"
+                "$ref": "#/components/schemas/FelhasznaloDTO"
               }
             }
           }
@@ -918,24 +986,41 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/KategoriaDto"
+                "$ref": "#/components/schemas/KategoriaDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/KategoriaDto"
+                "$ref": "#/components/schemas/KategoriaDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/KategoriaDto"
+                "$ref": "#/components/schemas/KategoriaDTO"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Kategoria"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Kategoria"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Kategoria"
+                }
+              }
+            }
           }
         }
       }
@@ -998,17 +1083,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/KategoriaDto"
+                "$ref": "#/components/schemas/KategoriaDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/KategoriaDto"
+                "$ref": "#/components/schemas/KategoriaDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/KategoriaDto"
+                "$ref": "#/components/schemas/KategoriaDTO"
               }
             }
           }
@@ -1038,17 +1123,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/KategoriaPatchDto"
+                "$ref": "#/components/schemas/KategoriaDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/KategoriaPatchDto"
+                "$ref": "#/components/schemas/KategoriaDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/KategoriaPatchDto"
+                "$ref": "#/components/schemas/KategoriaDTO"
               }
             }
           }
@@ -1126,24 +1211,41 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfAlkTartalmazDto"
+                "$ref": "#/components/schemas/KonfAlkTartalmazDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfAlkTartalmazDto"
+                "$ref": "#/components/schemas/KonfAlkTartalmazDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfAlkTartalmazDto"
+                "$ref": "#/components/schemas/KonfAlkTartalmazDTO"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/KonfAlkTartalmaz"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/KonfAlkTartalmaz"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/KonfAlkTartalmaz"
+                }
+              }
+            }
           }
         }
       }
@@ -1224,17 +1326,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfAlkTartalmazDto"
+                "$ref": "#/components/schemas/KonfAlkTartalmazDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfAlkTartalmazDto"
+                "$ref": "#/components/schemas/KonfAlkTartalmazDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfAlkTartalmazDto"
+                "$ref": "#/components/schemas/KonfAlkTartalmazDTO"
               }
             }
           }
@@ -1273,17 +1375,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfAlkTartalmazPatchDto"
+                "$ref": "#/components/schemas/KonfAlkTartalmazDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfAlkTartalmazPatchDto"
+                "$ref": "#/components/schemas/KonfAlkTartalmazDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfAlkTartalmazPatchDto"
+                "$ref": "#/components/schemas/KonfAlkTartalmazDTO"
               }
             }
           }
@@ -1370,24 +1472,41 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfiguracioDto"
+                "$ref": "#/components/schemas/KonfiguracioDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfiguracioDto"
+                "$ref": "#/components/schemas/KonfiguracioDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfiguracioDto"
+                "$ref": "#/components/schemas/KonfiguracioDTO"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Konfiguracio"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Konfiguracio"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Konfiguracio"
+                }
+              }
+            }
           }
         }
       }
@@ -1450,17 +1569,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfiguracioDto"
+                "$ref": "#/components/schemas/KonfiguracioDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfiguracioDto"
+                "$ref": "#/components/schemas/KonfiguracioDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfiguracioDto"
+                "$ref": "#/components/schemas/KonfiguracioDTO"
               }
             }
           }
@@ -1490,17 +1609,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfiguracioPatchDto"
+                "$ref": "#/components/schemas/KonfiguracioDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfiguracioPatchDto"
+                "$ref": "#/components/schemas/KonfiguracioDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/KonfiguracioPatchDto"
+                "$ref": "#/components/schemas/KonfiguracioDTO"
               }
             }
           }
@@ -1578,24 +1697,41 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/KuponDto"
+                "$ref": "#/components/schemas/KuponDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/KuponDto"
+                "$ref": "#/components/schemas/KuponDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/KuponDto"
+                "$ref": "#/components/schemas/KuponDTO"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Kupon"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Kupon"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Kupon"
+                }
+              }
+            }
           }
         }
       }
@@ -1658,17 +1794,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/KuponDto"
+                "$ref": "#/components/schemas/KuponDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/KuponDto"
+                "$ref": "#/components/schemas/KuponDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/KuponDto"
+                "$ref": "#/components/schemas/KuponDTO"
               }
             }
           }
@@ -1698,17 +1834,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/KuponPatchDto"
+                "$ref": "#/components/schemas/KuponDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/KuponPatchDto"
+                "$ref": "#/components/schemas/KuponDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/KuponPatchDto"
+                "$ref": "#/components/schemas/KuponDTO"
               }
             }
           }
@@ -1733,6 +1869,47 @@
               "format": "int32"
             }
           }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Login": {
+      "post": {
+        "tags": [
+          "Login"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Login"
         ],
         "responses": {
           "200": {
@@ -1786,24 +1963,41 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/RendAlkMegrendelDto"
+                "$ref": "#/components/schemas/RendAlkMegrendelDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/RendAlkMegrendelDto"
+                "$ref": "#/components/schemas/RendAlkMegrendelDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/RendAlkMegrendelDto"
+                "$ref": "#/components/schemas/RendAlkMegrendelDTO"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/RendAlkMegrendel"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RendAlkMegrendel"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RendAlkMegrendel"
+                }
+              }
+            }
           }
         }
       }
@@ -1884,17 +2078,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/RendAlkMegrendelDto"
+                "$ref": "#/components/schemas/RendAlkMegrendelDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/RendAlkMegrendelDto"
+                "$ref": "#/components/schemas/RendAlkMegrendelDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/RendAlkMegrendelDto"
+                "$ref": "#/components/schemas/RendAlkMegrendelDTO"
               }
             }
           }
@@ -1933,17 +2127,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/RendAlkMegrendelPatchDto"
+                "$ref": "#/components/schemas/RendAlkMegrendelDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/RendAlkMegrendelPatchDto"
+                "$ref": "#/components/schemas/RendAlkMegrendelDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/RendAlkMegrendelPatchDto"
+                "$ref": "#/components/schemas/RendAlkMegrendelDTO"
               }
             }
           }
@@ -2030,24 +2224,41 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/RendelesDto"
+                "$ref": "#/components/schemas/RendelesDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/RendelesDto"
+                "$ref": "#/components/schemas/RendelesDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/RendelesDto"
+                "$ref": "#/components/schemas/RendelesDTO"
               }
             }
           }
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Rendeles"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Rendeles"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Rendeles"
+                }
+              }
+            }
           }
         }
       }
@@ -2110,17 +2321,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/RendelesDto"
+                "$ref": "#/components/schemas/RendelesDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/RendelesDto"
+                "$ref": "#/components/schemas/RendelesDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/RendelesDto"
+                "$ref": "#/components/schemas/RendelesDTO"
               }
             }
           }
@@ -2150,17 +2361,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/RendelesPatchDto"
+                "$ref": "#/components/schemas/RendelesDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/RendelesPatchDto"
+                "$ref": "#/components/schemas/RendelesDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/RendelesPatchDto"
+                "$ref": "#/components/schemas/RendelesDTO"
               }
             }
           }
@@ -2237,41 +2448,7 @@
         },
         "additionalProperties": false
       },
-      "AlkatreszDto": {
-        "type": "object",
-        "properties": {
-          "kategoriaId": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "nev": {
-            "type": "string",
-            "nullable": true
-          },
-          "keszlet": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "nettoAr": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "afa": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "pontszam": {
-            "type": "number",
-            "format": "double"
-          },
-          "adatok": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "AlkatreszPatchDto": {
+      "AlkatreszDTO": {
         "type": "object",
         "properties": {
           "kategoriaId": {
@@ -2367,57 +2544,7 @@
         },
         "additionalProperties": false
       },
-      "CimDto": {
-        "type": "object",
-        "properties": {
-          "felhId": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "orszag": {
-            "type": "string",
-            "nullable": true
-          },
-          "telepules": {
-            "type": "string",
-            "nullable": true
-          },
-          "iranyitoszam": {
-            "type": "string",
-            "nullable": true
-          },
-          "kozteruletNev": {
-            "type": "string",
-            "nullable": true
-          },
-          "kozteruletTipus": {
-            "type": "string",
-            "nullable": true
-          },
-          "hazszam": {
-            "type": "string",
-            "nullable": true
-          },
-          "epulet": {
-            "type": "string",
-            "nullable": true
-          },
-          "emelet": {
-            "type": "string",
-            "nullable": true
-          },
-          "ajto": {
-            "type": "string",
-            "nullable": true
-          },
-          "adoszam": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "CimPatchDto": {
+      "CimDTO": {
         "type": "object",
         "properties": {
           "felhId": {
@@ -2523,18 +2650,27 @@
             "type": "string",
             "nullable": true
           },
-          "jelszo": {
+          "szerepkor": {
             "type": "string",
             "nullable": true
           },
+          "jelszo": {
+            "type": "string",
+            "format": "byte",
+            "nullable": true
+          },
           "telefonszam": {
+            "type": "string",
+            "nullable": true
+          },
+          "token": {
             "type": "string",
             "nullable": true
           }
         },
         "additionalProperties": false
       },
-      "FelhasznaloDto": {
+      "FelhasznaloDTO": {
         "type": "object",
         "properties": {
           "vezeteknev": {
@@ -2549,29 +2685,7 @@
             "type": "string",
             "nullable": true
           },
-          "jelszo": {
-            "type": "string",
-            "nullable": true
-          },
-          "telefonszam": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "FelhasznaloPatchDto": {
-        "type": "object",
-        "properties": {
-          "vezeteknev": {
-            "type": "string",
-            "nullable": true
-          },
-          "keresztnev": {
-            "type": "string",
-            "nullable": true
-          },
-          "email": {
+          "szerepkor": {
             "type": "string",
             "nullable": true
           },
@@ -2608,22 +2722,7 @@
         },
         "additionalProperties": false
       },
-      "KategoriaDto": {
-        "type": "object",
-        "properties": {
-          "szuloId": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
-          },
-          "nev": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "KategoriaPatchDto": {
+      "KategoriaDTO": {
         "type": "object",
         "properties": {
           "szuloId": {
@@ -2662,27 +2761,19 @@
         },
         "additionalProperties": false
       },
-      "KonfAlkTartalmazDto": {
+      "KonfAlkTartalmazDTO": {
         "type": "object",
         "properties": {
           "konfId": {
             "type": "integer",
-            "format": "int32"
+            "format": "int32",
+            "nullable": true
           },
           "alkId": {
             "type": "integer",
-            "format": "int32"
+            "format": "int32",
+            "nullable": true
           },
-          "mennyiseg": {
-            "type": "integer",
-            "format": "int32"
-          }
-        },
-        "additionalProperties": false
-      },
-      "KonfAlkTartalmazPatchDto": {
-        "type": "object",
-        "properties": {
           "mennyiseg": {
             "type": "integer",
             "format": "int32",
@@ -2720,29 +2811,7 @@
         },
         "additionalProperties": false
       },
-      "KonfiguracioDto": {
-        "type": "object",
-        "properties": {
-          "felhasznaloId": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "nev": {
-            "type": "string",
-            "nullable": true
-          },
-          "leiras": {
-            "type": "string",
-            "nullable": true
-          },
-          "letrehozasDatum": {
-            "type": "string",
-            "format": "date-time"
-          }
-        },
-        "additionalProperties": false
-      },
-      "KonfiguracioPatchDto": {
+      "KonfiguracioDTO": {
         "type": "object",
         "properties": {
           "felhasznaloId": {
@@ -2792,7 +2861,7 @@
         },
         "additionalProperties": false
       },
-      "KuponDto": {
+      "KuponDTO": {
         "type": "object",
         "properties": {
           "kod": {
@@ -2805,34 +2874,26 @@
           },
           "kedvErtek": {
             "type": "integer",
-            "format": "int32"
+            "format": "int32",
+            "nullable": true
           },
           "minKosarertek": {
             "type": "integer",
-            "format": "int32"
+            "format": "int32",
+            "nullable": true
           }
         },
         "additionalProperties": false
       },
-      "KuponPatchDto": {
+      "LoginDTO": {
         "type": "object",
         "properties": {
-          "kod": {
+          "email": {
             "type": "string",
             "nullable": true
           },
-          "tipus": {
+          "jelszo": {
             "type": "string",
-            "nullable": true
-          },
-          "kedvErtek": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
-          },
-          "minKosarertek": {
-            "type": "integer",
-            "format": "int32",
             "nullable": true
           }
         },
@@ -2870,35 +2931,19 @@
         },
         "additionalProperties": false
       },
-      "RendAlkMegrendelDto": {
+      "RendAlkMegrendelDTO": {
         "type": "object",
         "properties": {
           "rendId": {
             "type": "integer",
-            "format": "int32"
+            "format": "int32",
+            "nullable": true
           },
           "alkId": {
             "type": "integer",
-            "format": "int32"
+            "format": "int32",
+            "nullable": true
           },
-          "mennyiseg": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "nettoAr": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "afa": {
-            "type": "integer",
-            "format": "int32"
-          }
-        },
-        "additionalProperties": false
-      },
-      "RendAlkMegrendelPatchDto": {
-        "type": "object",
-        "properties": {
           "mennyiseg": {
             "type": "integer",
             "format": "int32",
@@ -2983,57 +3028,7 @@
         },
         "additionalProperties": false
       },
-      "RendelesDto": {
-        "type": "object",
-        "properties": {
-          "felhasznaloId": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "kuponId": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
-          },
-          "szalCimId": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
-          },
-          "szamCimId": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
-          },
-          "statusz": {
-            "type": "string",
-            "nullable": true
-          },
-          "bruttoOsszeg": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "nettoOsszeg": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "rendelesDatum": {
-            "type": "string",
-            "format": "date-time",
-            "nullable": true
-          },
-          "fizetesiMod": {
-            "type": "string",
-            "nullable": true
-          },
-          "szallitasiMod": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "RendelesPatchDto": {
+      "RendelesDTO": {
         "type": "object",
         "properties": {
           "felhasznaloId": {
@@ -3086,39 +3081,19 @@
         },
         "additionalProperties": false
       },
-      "VelemenyDto": {
+      "VelemenyDTO": {
         "type": "object",
         "properties": {
           "felhId": {
             "type": "integer",
-            "format": "int32"
+            "format": "int32",
+            "nullable": true
           },
           "alkId": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "pontszam": {
             "type": "integer",
             "format": "int32",
             "nullable": true
           },
-          "kedvencnekJelol": {
-            "type": "boolean"
-          },
-          "datum": {
-            "type": "string",
-            "format": "date-time"
-          },
-          "szoveg": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "VelemenyPatchDto": {
-        "type": "object",
-        "properties": {
           "pontszam": {
             "type": "integer",
             "format": "int32",
@@ -3140,6 +3115,18 @@
         },
         "additionalProperties": false
       }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "scheme": "Bearer",
+        "bearerFormat": "JWT"
+      }
     }
-  }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
 }

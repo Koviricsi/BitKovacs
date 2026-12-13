@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PROJEKT\\BitKovacsAdmin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86C24A07-059D-BD86-8D19-FC26D86468A7}|BitKovacsAdmin\\BitKovacsAdmin.csproj|d:\\projekt\\bitkovacsadmin\\bitkovacsadmin\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C24A07-059D-BD86-8D19-FC26D86468A7}|BitKovacsAdmin\\BitKovacsAdmin.csproj|solutionrelative:bitkovacsadmin\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C24A07-059D-BD86-8D19-FC26D86468A7}|BitKovacsAdmin\\BitKovacsAdmin.csproj|d:\\projekt\\bitkovacsadmin\\bitkovacsadmin\\views\\alkatreszview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{86C24A07-059D-BD86-8D19-FC26D86468A7}|BitKovacsAdmin\\BitKovacsAdmin.csproj|solutionrelative:bitkovacsadmin\\views\\alkatreszview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C24A07-059D-BD86-8D19-FC26D86468A7}|BitKovacsAdmin\\BitKovacsAdmin.csproj|d:\\projekt\\bitkovacsadmin\\bitkovacsadmin\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{86C24A07-059D-BD86-8D19-FC26D86468A7}|BitKovacsAdmin\\BitKovacsAdmin.csproj|solutionrelative:bitkovacsadmin\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "D:\\PROJEKT\\BitKovacsAdmin\\BitKovacsAdmin\\ApiClient.cs",
+              "RelativeDocumentMoniker": "BitKovacsAdmin\\ApiClient.cs",
+              "ToolTip": "D:\\PROJEKT\\BitKovacsAdmin\\BitKovacsAdmin\\ApiClient.cs",
+              "RelativeToolTip": "BitKovacsAdmin\\ApiClient.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowJsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T07:56:55.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlkatreszView.xaml",
+              "DocumentMoniker": "D:\\PROJEKT\\BitKovacsAdmin\\BitKovacsAdmin\\Views\\AlkatreszView.xaml",
+              "RelativeDocumentMoniker": "BitKovacsAdmin\\Views\\AlkatreszView.xaml",
+              "ToolTip": "D:\\PROJEKT\\BitKovacsAdmin\\BitKovacsAdmin\\Views\\AlkatreszView.xaml",
+              "RelativeToolTip": "BitKovacsAdmin\\Views\\AlkatreszView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T07:55:10.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\PROJEKT\\BitKovacsAdmin\\BitKovacsAdmin\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BitKovacsAdmin\\MainWindow.xaml",
+              "ToolTip": "D:\\PROJEKT\\BitKovacsAdmin\\BitKovacsAdmin\\MainWindow.xaml",
+              "RelativeToolTip": "BitKovacsAdmin\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T08:03:36.245Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -29,11 +29,21 @@
     "Parameters": [
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.AlkatreszController\u002BAlkatreszDto",
+        "Type": "BitKovacsAPI.Controllers.AlkatreszDTO",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Alkatresz",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "BitKovacsAPI.Controllers.AlkatreszController",
@@ -76,7 +86,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.AlkatreszController\u002BAlkatreszDto",
+        "Type": "BitKovacsAPI.Controllers.AlkatreszDTO",
         "IsRequired": true
       }
     ],
@@ -97,7 +107,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.AlkatreszController\u002BAlkatreszPatchDto",
+        "Type": "BitKovacsAPI.Controllers.AlkatreszDTO",
         "IsRequired": true
       }
     ],
@@ -149,11 +159,21 @@
     "Parameters": [
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.CimController\u002BCimDto",
+        "Type": "BitKovacsAPI.Controllers.CimDTO",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Cim",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "BitKovacsAPI.Controllers.CimController",
@@ -196,7 +216,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.CimController\u002BCimDto",
+        "Type": "BitKovacsAPI.Controllers.CimDTO",
         "IsRequired": true
       }
     ],
@@ -217,7 +237,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.CimController\u002BCimPatchDto",
+        "Type": "BitKovacsAPI.Controllers.CimDTO",
         "IsRequired": true
       }
     ],
@@ -269,11 +289,21 @@
     "Parameters": [
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController\u002BVelemenyDto",
+        "Type": "BitKovacsAPI.Controllers.VelemenyDTO",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.FelhAlkVelemenyez",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController",
@@ -326,7 +356,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController\u002BVelemenyDto",
+        "Type": "BitKovacsAPI.Controllers.VelemenyDTO",
         "IsRequired": true
       }
     ],
@@ -352,7 +382,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.FelhAlkVelemenyezController\u002BVelemenyPatchDto",
+        "Type": "BitKovacsAPI.Controllers.VelemenyDTO",
         "IsRequired": true
       }
     ],
@@ -409,11 +439,21 @@
     "Parameters": [
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.FelhasznaloController\u002BFelhasznaloDto",
+        "Type": "BitKovacsAPI.Controllers.FelhasznaloDTO",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Felhasznalo",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "BitKovacsAPI.Controllers.FelhasznaloController",
@@ -456,7 +496,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.FelhasznaloController\u002BFelhasznaloDto",
+        "Type": "BitKovacsAPI.Controllers.FelhasznaloDTO",
         "IsRequired": true
       }
     ],
@@ -477,7 +517,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.FelhasznaloController\u002BFelhasznaloPatchDto",
+        "Type": "BitKovacsAPI.Controllers.FelhasznaloDTO",
         "IsRequired": true
       }
     ],
@@ -529,11 +569,21 @@
     "Parameters": [
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.KategoriaController\u002BKategoriaDto",
+        "Type": "BitKovacsAPI.Controllers.KategoriaDTO",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Kategoria",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "BitKovacsAPI.Controllers.KategoriaController",
@@ -576,7 +626,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.KategoriaController\u002BKategoriaDto",
+        "Type": "BitKovacsAPI.Controllers.KategoriaDTO",
         "IsRequired": true
       }
     ],
@@ -597,7 +647,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.KategoriaController\u002BKategoriaPatchDto",
+        "Type": "BitKovacsAPI.Controllers.KategoriaDTO",
         "IsRequired": true
       }
     ],
@@ -649,11 +699,21 @@
     "Parameters": [
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.KonfAlkTartalmazController\u002BKonfAlkTartalmazDto",
+        "Type": "BitKovacsAPI.Controllers.KonfAlkTartalmazDTO",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.KonfAlkTartalmaz",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "BitKovacsAPI.Controllers.KonfAlkTartalmazController",
@@ -706,7 +766,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.KonfAlkTartalmazController\u002BKonfAlkTartalmazDto",
+        "Type": "BitKovacsAPI.Controllers.KonfAlkTartalmazDTO",
         "IsRequired": true
       }
     ],
@@ -732,7 +792,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.KonfAlkTartalmazController\u002BKonfAlkTartalmazPatchDto",
+        "Type": "BitKovacsAPI.Controllers.KonfAlkTartalmazDTO",
         "IsRequired": true
       }
     ],
@@ -789,11 +849,21 @@
     "Parameters": [
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.KonfiguracioController\u002BKonfiguracioDto",
+        "Type": "BitKovacsAPI.Controllers.KonfiguracioDTO",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Konfiguracio",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "BitKovacsAPI.Controllers.KonfiguracioController",
@@ -836,7 +906,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.KonfiguracioController\u002BKonfiguracioDto",
+        "Type": "BitKovacsAPI.Controllers.KonfiguracioDTO",
         "IsRequired": true
       }
     ],
@@ -857,7 +927,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.KonfiguracioController\u002BKonfiguracioPatchDto",
+        "Type": "BitKovacsAPI.Controllers.KonfiguracioDTO",
         "IsRequired": true
       }
     ],
@@ -909,11 +979,21 @@
     "Parameters": [
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.KuponController\u002BKuponDto",
+        "Type": "BitKovacsAPI.Controllers.KuponDTO",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Kupon",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "BitKovacsAPI.Controllers.KuponController",
@@ -956,7 +1036,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.KuponController\u002BKuponDto",
+        "Type": "BitKovacsAPI.Controllers.KuponDTO",
         "IsRequired": true
       }
     ],
@@ -977,7 +1057,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.KuponController\u002BKuponPatchDto",
+        "Type": "BitKovacsAPI.Controllers.KuponDTO",
         "IsRequired": true
       }
     ],
@@ -997,6 +1077,32 @@
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.LoginController",
+    "Method": "Login",
+    "RelativePath": "api/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "BitKovacsAPI.Controllers.LoginDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BitKovacsAPI.Controllers.LoginController",
+    "Method": "Logout",
+    "RelativePath": "api/Login",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   },
   {
@@ -1029,11 +1135,21 @@
     "Parameters": [
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.RendAlkMegrendelController\u002BRendAlkMegrendelDto",
+        "Type": "BitKovacsAPI.Controllers.RendAlkMegrendelDTO",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.RendAlkMegrendel",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "BitKovacsAPI.Controllers.RendAlkMegrendelController",
@@ -1086,7 +1202,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.RendAlkMegrendelController\u002BRendAlkMegrendelDto",
+        "Type": "BitKovacsAPI.Controllers.RendAlkMegrendelDTO",
         "IsRequired": true
       }
     ],
@@ -1112,7 +1228,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.RendAlkMegrendelController\u002BRendAlkMegrendelPatchDto",
+        "Type": "BitKovacsAPI.Controllers.RendAlkMegrendelDTO",
         "IsRequired": true
       }
     ],
@@ -1169,11 +1285,21 @@
     "Parameters": [
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.RendelesController\u002BRendelesDto",
+        "Type": "BitKovacsAPI.Controllers.RendelesDTO",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "BitKovacsAPI.Models.Rendeles",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "BitKovacsAPI.Controllers.RendelesController",
@@ -1216,7 +1342,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.RendelesController\u002BRendelesDto",
+        "Type": "BitKovacsAPI.Controllers.RendelesDTO",
         "IsRequired": true
       }
     ],
@@ -1237,7 +1363,7 @@
       },
       {
         "Name": "value",
-        "Type": "BitKovacsAPI.Controllers.RendelesController\u002BRendelesPatchDto",
+        "Type": "BitKovacsAPI.Controllers.RendelesDTO",
         "IsRequired": true
       }
     ],

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BitKovacsAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b2cbb82fb987d3ddd8e28058f360b2e8446496c3")]
 [assembly: System.Reflection.AssemblyProductAttribute("BitKovacsAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BitKovacsAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

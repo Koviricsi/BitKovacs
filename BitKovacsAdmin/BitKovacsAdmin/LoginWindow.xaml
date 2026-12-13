@@ -1,0 +1,30 @@
+<Window x:Class="BitKovacsAdmin.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="BitKovács Admin - Bejelentkezés"
+        Height="320" Width="380"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen">
+    <StackPanel Margin="20">
+        <Label Content="API URL:"/>
+        <TextBox x:Name="tbApiUrl" Text="http://localhost:5010"/>
+
+        <Label Content="Email:" Margin="0,6,0,0"/>
+        <TextBox x:Name="tbEmail"/>
+
+        <Label Content="Jelszó:" Margin="0,6,0,0"/>
+        <PasswordBox x:Name="pbJelszo"/>
+
+        <Button x:Name="btnBejelentkezes"
+                Content="Bejelentkezés"
+                IsDefault="True"
+                Margin="0,14,0,0"
+                Padding="8,5"
+                Click="BtnBejelentkezes_Click"/>
+
+        <TextBlock x:Name="tbHiba"
+                   Foreground="Red"
+                   TextWrapping="Wrap"
+                   Margin="0,10,0,0"/>
+    </StackPanel>
+</Window>
